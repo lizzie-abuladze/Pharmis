@@ -21,18 +21,22 @@
         </ul>
       </nav>
       <div class="header-actions">
-        <a href="branches.html" class="search-pill">მოძებნე წამალი ფილიალში...</a>
+        <a href="branches.html" class="search-pill">მოძებნე...</a>
         <a href="cart.html" class="cart-link">კალათა</a>
       </div>
     </div>
   </header>
 
-  <section class="page-banner">
-    <div class="container">
-      <span class="pill-badge">შეკვეთის დეტალები</span>
-      <h1>თქვენი კალათა</h1>
-    </div>
+  <section class="cart-head">
+    <div class="container cart-wrap"><h1>თქვენი კალათა</h1><p id="cart-count"></p></div>
   </section>
+  <div class="container cart-wrap">
+    <div id="cart"></div>
+    <div id="saved"></div>
+    <p><a href="catalog.html"><strong>← შოპინგის გაგრძელება</strong></a></p>
+    <h2 class="cart-more">დაამატეთ შეკვეთას</h2>
+    <div class="products-grid"></div>
+  </div>
 
   <footer>
     <div class="container">
@@ -75,5 +79,8 @@
     </div>
   </footer>
 
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
 </body>
 </html>
