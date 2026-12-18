@@ -23,7 +23,7 @@ function setText(selector, text) {
 
 
 
-document.title = product.name + " — PHARMIS";
+document.title = product.name + " - PHARMIS";
 setText("#name", product.name);
 setText("#category", product.category);
 setText("#dose", product.dose);
